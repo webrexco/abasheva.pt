@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Antes de assinar o seu CPCV | Irina Abasheva</title>
+<!-- Fonts: Playfair Display & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- FontAwesome Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFBF7',
+                        'cream-card': '#FAF6F0',
+                        gold: {
+                            light: '#E6CA7E',
+                            DEFAULT: '#C5A059',
+                            dark: '#9A7B39',
+                        },
+                        charcoal: {
+                            light: '#4A4846',
+                            DEFAULT: '#2C2A29',
+                            dark: '#1A1918'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #FDFBF7;
+            color: #2C2A29;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #C5A059 0%, #9A7B39 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .gold-border {
+            border-color: #C5A059;
+        }
+        
+        .gold-btn {
+            background: linear-gradient(135deg, #C5A059 0%, #B38E46 100%);
+            color: #FFFFFF;
+            transition: all 0.3s ease;
+        }
+        
+        .gold-btn:hover {
+            background: linear-gradient(135deg, #B38E46 0%, #9A7B39 100%);
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+            transform: translateY(-1px);
+        }
+
+        .gold-outline-btn {
+            border: 1px solid #C5A059;
+            color: #2C2A29;
+            transition: all 0.3s ease;
+        }
+
+        .gold-outline-btn:hover {
+            background-color: #C5A059;
+            color: #FFFFFF;
+        }
+
+        /* Glassmorphism Navigation Header */
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        /* Subtle Smooth Transitions */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: #C5A059;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link.active::after, .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-link.active {
+            color: #C5A059;
+            font-weight: 600;
+        }
+
+        .page-section {
+            display: none;
+            animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E6CA7E;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C5A059;
+        }
+    </style>
+<meta content="Dez verificações essenciais antes de assinar um CPCV: crédito, sinal, documentos do imóvel, legitimidade do vendedor e despesas." name="description"/><meta content="https://abasheva.pt/assets/articles/TwoBridgesMargemSul/bridge-illustration.webp" property="og:image"/><link href="https://abasheva.pt/articles/BeforeYouSignCPCV/" rel="canonical"/><link href="https://abasheva.pt/articles/BeforeYouSignCPCV/" hreflang="pt" rel="alternate"/><link href="https://abasheva.pt/en/articles/BeforeYouSignCPCV/" hreflang="en" rel="alternate"/><link href="https://abasheva.pt/ru/articles/BeforeYouSignCPCV/" hreflang="ru" rel="alternate"/><style>
+.cpcv-page{width:100%}.cpcv-head{width:100%;margin:0 0 2.5rem 0}.cpcv-kicker{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:#9A7B39;font-weight:600;margin-bottom:.9rem}.cpcv-title{font-family:"Playfair Display",serif;font-size:clamp(1.875rem,3.8vw,3rem);line-height:1.2;color:#2C2A29;margin:0 0 1.35rem;max-width:880px}.cpcv-subtitle{font-size:clamp(1.2rem,2.2vw,1.5rem);font-weight:700;line-height:1.28;color:#1F6B57;max-width:1100px;margin:0 0 1.3rem}.cpcv-intro{max-width:980px;color:#5A5652;font-size:1.06rem;line-height:1.85}.cpcv-intro p{margin:0 0 .8rem}.cpcv-line{width:120px;height:3px;background:#C5A059;margin:1.9rem 0 2.8rem}.cpcv-progress{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;border:1px solid rgba(44,42,41,.1);border-radius:22px;padding:1.2rem 1.35rem;margin:0 0 2.5rem}.cpcv-progress-left{flex:1;min-width:0}.cpcv-progress-label{display:flex;align-items:center;gap:.8rem;color:#2C2A29;font-size:1rem;margin-bottom:.8rem}.cpcv-progress-label strong{font-size:1.05rem}.cpcv-progress-count{font-size:2rem;line-height:1;color:#1F6B57;font-weight:700}.cpcv-progress-bar{height:12px;background:#ECE8DE;border-radius:999px;overflow:hidden}.cpcv-progress-fill{height:100%;width:0;background:#1F6B57;border-radius:999px;transition:width .25s ease}.cpcv-progress-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}.cpcv-btn-ui{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:14px;border:1px solid rgba(44,42,41,.14);background:#fff;color:#2C2A29;font-weight:600;text-decoration:none;cursor:pointer;transition:all .2s ease}.cpcv-btn-ui:hover{border-color:#9A7B39;color:#9A7B39}.cpcv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.cpcv-card{background:#fff;border:1px solid rgba(44,42,41,.1);border-radius:26px;padding:1.55rem 1.55rem 1.35rem}.cpcv-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:1rem}.cpcv-card-titlewrap{display:flex;align-items:flex-start;gap:14px}.cpcv-num{flex:0 0 42px;width:42px;height:42px;border-radius:999px;border:1.5px solid rgba(197,160,89,.7);color:#9A7B39;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:600}.cpcv-card h2{font-family:"Playfair Display",serif;font-size:clamp(1.35rem,2.0vw,1.75rem);line-height:1.12;color:#2C2A29;font-weight:600;margin:0;max-width:490px}.cpcv-emoji{font-size:1.45rem;line-height:1;opacity:.9;margin-top:.2rem}.cpcv-small-note{font-style:italic;color:#7B756F;font-size:.93rem;line-height:1.6;margin:-.1rem 0 .9rem 0}.cpcv-list{list-style:none;margin:0;padding:0;display:grid;gap:.95rem}.cpcv-item{display:flex;align-items:flex-start;gap:.85rem;line-height:1.62;color:#383634;font-size:1.02rem;transition:opacity .2s ease,color .2s ease}.cpcv-item input{appearance:none;-webkit-appearance:none;flex:0 0 18px;width:18px;height:18px;border:1.6px solid #8B8883;border-radius:4px;margin-top:4px;background:#fff;cursor:pointer;position:relative}.cpcv-item input:checked{border-color:#1F6B57;background:#1F6B57}.cpcv-item input:checked::after{content:"";position:absolute;left:4px;top:0px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}.cpcv-item.done{opacity:.55;color:#8a8681}.cpcv-item.done span{text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:#b7b1a8}.cpcv-why{margin-top:1.15rem;padding-top:1.1rem;border-top:1px solid rgba(44,42,41,.08);font-size:1.01rem;line-height:1.7;color:#4C4945}.cpcv-why strong{color:#1F6B57;font-weight:700}.cpcv-note{margin:2.8rem 0 1.8rem;background:#F6F1E7;border-left:4px solid #C5A059;border-radius:0 22px 22px 0;padding:2rem 1.7rem}.cpcv-note h2{font-family:"Playfair Display",serif;font-size:clamp(1.6rem,2.6vw,2rem);line-height:1.1;color:#2C2A29;margin:0 0 .9rem}.cpcv-note p{font-size:1.08rem;line-height:1.78;color:#3E3B38;margin:0 0 .85rem}.cpcv-note p:last-child{margin-bottom:0}.cpcv-cta{background:#16634F;border-radius:28px;padding:2.2rem 1.7rem;color:#fff;margin-top:0}.cpcv-cta h2{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,2.8vw,2.2rem);line-height:1.1;color:#F8F4EA;margin:0 0 .95rem}.cpcv-cta p{font-size:1.1rem;line-height:1.8;color:#E6F0EB;max-width:900px;margin:0 0 1rem}.cpcv-cta .disclaimer{font-size:.92rem;line-height:1.7;color:#D2E1DA;margin-top:1rem}.cpcv-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:1.15rem}.cpcv-btn-main,.cpcv-btn-secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:14px;padding:14px 26px;font-weight:600;text-decoration:none;transition:all .2s ease}.cpcv-btn-main{background:#F6E8C8;color:#175340!important}.cpcv-btn-main:hover{background:#fff0d0}.cpcv-btn-secondary{border:1px solid rgba(255,255,255,.45);color:#fff!important}.cpcv-btn-secondary:hover{background:rgba(255,255,255,.06)}@media(max-width:980px){.cpcv-grid{grid-template-columns:1fr}.cpcv-progress{flex-direction:column;align-items:stretch}.cpcv-progress-actions{justify-content:flex-start}.cpcv-title{max-width:680px}}@media(max-width:640px){.cpcv-title{font-size:1.875rem}.cpcv-subtitle{font-size:1.2rem}.cpcv-card{padding:1.25rem 1.1rem 1.15rem;border-radius:22px}.cpcv-card-titlewrap{gap:10px}.cpcv-num{width:36px;height:36px;flex-basis:36px;font-size:.95rem}.cpcv-card h2{font-size:1.38rem}.cpcv-item{font-size:.98rem;gap:.75rem}.cpcv-progress{padding:1rem}.cpcv-progress-count{font-size:1.75rem}.cpcv-note,.cpcv-cta{padding:1.4rem 1.15rem;border-radius:22px}}
+</style></head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-gold selection:text-white">
+<header class="sticky top-0 z-50 glass-nav border-b border-gold/15 transition-all duration-300">
+<div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 h-20 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="group flex flex-col" href="/">
+<span class="font-serif text-xl sm:text-2xl tracking-wider font-semibold text-charcoal group-hover:text-gold transition-colors">
+                    IRINA ABASHEVA
+                </span>
+<span class="text-[10px] sm:text-xs tracking-[0.2em] uppercase text-charcoal-light font-light">
+                    Real Estate • Portugal
+                </span>
+</a>
+<!-- Desktop Navigation Tabs -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="nav-link text-sm font-medium tracking-wide uppercase text-charcoal py-1" href="/" id="nav-home">
+<span data-i18n="nav_home">Início</span>
+</a>
+<a class="nav-link text-sm font-medium tracking-wide uppercase text-charcoal py-1" href="/services/" id="nav-services">
+<span data-i18n="nav_services">Serviços</span>
+</a>
+<a class="nav-link text-sm font-medium tracking-wide uppercase text-charcoal py-1 active" href="/articles/" id="nav-articles">
+<span data-i18n="nav_articles">Artigos</span>
+</a>
+<a class="nav-link text-sm font-medium tracking-wide uppercase text-charcoal py-1" href="/contact/" id="nav-contact">
+<span data-i18n="nav_contact">Contactos</span>
+</a>
+</nav>
+<!-- Language Switcher & Mobile Menu Button -->
+<div class="flex items-center space-x-4">
+<!-- Language Switcher -->
+<div class="inline-flex rounded-full border border-gold/30 p-1 bg-cream-card/80 text-xs font-medium">
+<a class="px-2.5 py-1 rounded-full transition-colors active-lang bg-gold text-white font-semibold" href="/articles/LisbonAircraftNoise/" id="lang-pt">PT</a><a class="px-2.5 py-1 rounded-full transition-colors text-charcoal hover:text-gold text-charcoal hover:text-gold" href="/en/articles/LisbonAircraftNoise/" id="lang-en">EN</a><a class="px-2.5 py-1 rounded-full transition-colors text-charcoal hover:text-gold text-charcoal hover:text-gold" href="/ru/articles/LisbonAircraftNoise/" id="lang-ru">RU</a></div>
+<!-- Mobile Hamburger Button -->
+<button aria-label="Toggle Navigation" class="md:hidden text-charcoal p-2 focus:outline-none" id="mobile-menu-btn">
+<i class="fa-solid fa-bars text-xl"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Drawer Menu -->
+<div class="hidden md:hidden bg-cream-card border-b border-gold/20 px-6 py-6 space-y-4" id="mobile-menu">
+<a class="block w-full text-left py-2 font-serif text-lg text-charcoal border-b border-gold/10" href="/">
+<span data-i18n="nav_home">Início</span>
+</a>
+<a class="block w-full text-left py-2 font-serif text-lg text-charcoal border-b border-gold/10" href="/services/">
+<span data-i18n="nav_services">Serviços</span>
+</a>
+<a class="block w-full text-left py-2 font-serif text-lg text-charcoal border-b border-gold/10" href="/">
+<span data-i18n="nav_articles">Artigos</span>
+</a>
+<a class="block w-full text-left py-2 font-serif text-lg text-charcoal" href="/contact/">
+<span data-i18n="nav_contact">Contactos</span>
+</a>
+</div>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-8 sm:py-12">
+<!-- ================= PAGE 1: HOME / ABOUT ================= -->
+<!-- ================= PAGE 2: SERVICES ================= -->
+<!-- ================= PAGE 3: ARTICLES ================= -->
+<!-- ================= PAGE 4: CONTACT ================= -->
+<section class="page-section active" id="article-detail"><article class="cpcv-page"><div class="cpcv-head"><div class="cpcv-kicker">Guia prático · Portugal</div><h1 class="cpcv-title">Antes de assinar o seu CPCV</h1><p class="cpcv-subtitle">10 coisas a verificar antes de comprar um imóvel em Portugal</p><div class="cpcv-intro"><p>Comprar casa é um momento entusiasmante. Mas um pequeno erro no contrato-promessa de compra e venda (CPCV) pode custar-lhe milhares de euros.</p><p>Antes de assinar ou fazer qualquer pagamento, confirme estes 10 pontos.</p></div><div class="cpcv-line"></div></div><section class="cpcv-progress"><div class="cpcv-progress-left"><div class="cpcv-progress-label"><span>O seu progresso</span><strong><span data-cpcv-count="">0</span> / <span data-cpcv-total="">0</span></strong></div><div class="cpcv-progress-bar"><div class="cpcv-progress-fill" data-cpcv-fill=""></div></div></div><div class="cpcv-progress-actions"><button class="cpcv-btn-ui" data-cpcv-print="" type="button">Imprimir / Guardar PDF</button><button class="cpcv-btn-ui" data-cpcv-reset="" type="button">Limpar marcações</button></div></section><div class="cpcv-grid"><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">1</div><div><h2>O próprio CPCV é válido?</h2></div></div><div class="cpcv-emoji">🏦</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="1-1" type="checkbox"/><span>As assinaturas foram reconhecidas presencialmente por um advogado, solicitador ou notário?</span></label><label class="cpcv-item"><input data-id="1-2" type="checkbox"/><span>O profissional que fez o reconhecimento confirmou a existência de licença de utilização ou de construção, ou que o imóvel está legalmente dispensado dessa licença?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Um CPCV celebrado sem as formalidades exigidas pode ser inválido, e as partes não podem simplesmente afastar essas exigências.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">2</div><div><h2>Proteção em caso de recusa de crédito e prazo para a escritura</h2></div></div><div class="cpcv-emoji">💰</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="2-1" type="checkbox"/><span>O contrato explica o que acontece se o banco recusar o crédito habitação ou aprovar um montante inferior ao necessário?</span></label><label class="cpcv-item"><input data-id="2-2" type="checkbox"/><span>Nesse caso, está expressamente prevista a devolução integral do <em>sinal</em>?</span></label><label class="cpcv-item"><input data-id="2-3" type="checkbox"/><span>O prazo para a escritura é suficiente para todo o processo bancário, incluindo a avaliação do imóvel?</span></label><label class="cpcv-item"><input data-id="2-4" type="checkbox"/><span>O prazo pode ser prorrogado se houver atrasos do banco ou na documentação?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Sem uma cláusula de financiamento bem definida, pode perder o <em>sinal</em> se o crédito não for aprovado. Uma pré-aprovação não equivale a uma aprovação final.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">3</div><div><h2>O <em>sinal</em> e o calendário de pagamentos</h2></div></div><div class="cpcv-emoji">⚠️</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="3-1" type="checkbox"/><span>O preço total, o valor do <em>sinal</em>, cada pagamento, a respetiva data e o meio de pagamento estão indicados?</span></label><label class="cpcv-item"><input data-id="3-2" type="checkbox"/><span>Está claro quem recebe o dinheiro e para que conta bancária será transferido?</span></label><label class="cpcv-item"><input data-id="3-3" type="checkbox"/><span>Cada pagamento está corretamente identificado como <em>sinal</em> ou como outro tipo de pagamento?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Em Portugal, o <em>sinal</em> é frequentemente pago diretamente ao vendedor, em vez de ficar numa conta de garantia, salvo acordo em contrário. Em regra, presume-se que é um sinal vinculativo, e não um simples adiantamento livremente reembolsável.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">4</div><div><h2>O que acontece se uma das partes desistir do negócio?</h2></div></div><div class="cpcv-emoji">📄</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="4-1" type="checkbox"/><span>Quais são as consequências se não conseguir concluir a compra, fora dos casos cobertos pela cláusula de financiamento?</span></label><label class="cpcv-item"><input data-id="4-2" type="checkbox"/><span>Quais são as consequências se o vendedor não concluir a venda?</span></label><label class="cpcv-item"><input data-id="4-3" type="checkbox"/><span>O contrato altera as consequências legais habituais ou permite exigir judicialmente o cumprimento do contrato (<em>execução específica</em>)?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Regra geral, se o comprador incumprir por culpa sua, perde o <em>sinal</em>; se o vendedor incumprir por culpa sua, terá de devolver o dobro, salvo disposição contratual em contrário.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">5</div><div><h2>O imóvel e a documentação</h2></div></div><div class="cpcv-emoji">🔑</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="5-1" type="checkbox"/><span>A morada, os limites e a descrição do imóvel no CPCV coincidem com a <em>certidão permanente</em> atualizada e a <em>caderneta predial</em>?</span></label><label class="cpcv-item"><input data-id="5-2" type="checkbox"/><span>A garagem, o lugar de estacionamento e a arrecadação estão expressamente incluídos e devidamente registados?</span></label><label class="cpcv-item"><input data-id="5-3" type="checkbox"/><span>A licença de utilização (quando aplicável), as plantas e o certificado energético correspondem à configuração real, sem obras não autorizadas?</span></label><label class="cpcv-item"><input data-id="5-4" type="checkbox"/><span>Existem hipotecas, penhoras ou outros ónus registados? O contrato prevê que sejam cancelados até à escritura?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Uma casa bonita pode ter problemas legais ou estruturais que não se veem à primeira vista.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">6</div><div><h2>O vendedor tem legitimidade para vender?</h2></div></div><div class="cpcv-emoji">🔧</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="6-1" type="checkbox"/><span>Quem assina é o proprietário legal ou tem poderes válidos para o representar (procuração, representação de sociedade ou todos os herdeiros legalmente habilitados)?</span></label><label class="cpcv-item"><input data-id="6-2" type="checkbox"/><span>É necessário o consentimento escrito do cônjuge?</span></label><label class="cpcv-item"><input data-id="6-3" type="checkbox"/><span>Alguém tem direito de preferência, como um arrendatário, comproprietário ou o município, especialmente em zonas protegidas ou históricas?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> A falta de um consentimento ou o esquecimento de um direito de preferência pode bloquear a venda à última hora.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">7</div><div><h2>Condomínio e obras no edifício</h2></div></div><div class="cpcv-emoji">🛋️</div></div><p class="cpcv-small-note">Para apartamentos e edifícios em propriedade horizontal.</p><div class="cpcv-list"><label class="cpcv-item"><input data-id="7-1" type="checkbox"/><span>Existem quotas de condomínio em atraso ou outras dívidas relacionadas com a fração?</span></label><label class="cpcv-item"><input data-id="7-2" type="checkbox"/><span>O que dizem as atas recentes das assembleias de condóminos sobre obras aprovadas ou previstas?</span></label><label class="cpcv-item"><input data-id="7-3" type="checkbox"/><span>O CPCV indica claramente quem suportará as despesas extraordinárias já aprovadas?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> Grandes obras no edifício, como a substituição da cobertura ou a recuperação da fachada, podem representar milhares de euros inesperados.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">8</div><div><h2>Estado do imóvel, ocupação e entrega das chaves</h2></div></div><div class="cpcv-emoji">💶</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="8-1" type="checkbox"/><span>Que móveis e eletrodomésticos ficam? Que reparações prometeu fazer o vendedor? Tudo está descrito no contrato ou num inventário anexo?</span></label><label class="cpcv-item"><input data-id="8-2" type="checkbox"/><span>O imóvel será entregue devoluto e livre de arrendatários? Em que data receberá as chaves?</span></label><label class="cpcv-item"><input data-id="8-3" type="checkbox"/><span>Fez uma inspeção técnica ao imóvel antes de assinar?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> As promessas verbais são muito difíceis de exigir depois da assinatura.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">9</div><div><h2>O orçamento total e as despesas da compra</h2></div></div><div class="cpcv-emoji">✅</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="9-1" type="checkbox"/><span>Previu o IMT, o Imposto do Selo, as despesas de notário e registo, os honorários jurídicos, os custos bancários e os seguros associados ao crédito?</span></label><label class="cpcv-item"><input data-id="9-2" type="checkbox"/><span>Sabe exatamente quanto terá de pagar no dia da escritura?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> É fundamental saber de quanto dinheiro vai precisar antes de assumir um compromisso vinculativo.</div></section><section class="cpcv-card"><div class="cpcv-card-head"><div class="cpcv-card-titlewrap"><div class="cpcv-num">10</div><div><h2>Proteção jurídica e registo ✅</h2></div></div><div class="cpcv-emoji">📝</div></div><div class="cpcv-list"><label class="cpcv-item"><input data-id="10-1" type="checkbox"/><span>Já tem número de identificação fiscal português (NIF)? Se não compreende português, dispõe de tradução certificada?</span></label><label class="cpcv-item"><input data-id="10-2" type="checkbox"/><span>Perguntou ao seu advogado se o CPCV deverá ter uma cláusula de <em>eficácia real</em> e ser registado, ou se será adequado pedir um <em>registo provisório de aquisição</em> antes da escritura?</span></label></div><div class="cpcv-why"><strong>Porque é importante:</strong> O registo pode ajudar a proteger a sua posição face a vendas ou hipotecas posteriores, enquanto aguarda pela escritura.</div></section></div><section class="cpcv-note"><h2>Mais um ponto importante</h2><p><strong>Nunca transfira o <em>sinal</em> antes de o CPCV ter sido analisado pelo seu advogado e assinado por ambas as partes.</strong></p><p>Uma pré-aprovação de crédito habitação nem sempre significa aprovação final do banco. O melhor é detetar o problema antes de assinar o contrato e transferir o sinal.</p></section><section class="cpcv-cta"><h2>Precisa de ajuda para comprar casa em Portugal?</h2><p>Sou a Irina, consultora imobiliária em Portugal. Ajudo a encontrar o imóvel certo, a identificar sinais de alerta desde cedo e acompanho o processo em colaboração com o seu advogado, para que nada de importante seja esquecido.</p><div class="cpcv-actions"><a class="cpcv-btn-main" href="https://wa.me/351911527581" rel="noopener noreferrer" target="_blank">Falar comigo no WhatsApp</a><a class="cpcv-btn-secondary" href="https://abasheva.pt/">Ir para abasheva.pt</a></div><p class="disclaimer"><em>Esta lista serve apenas para fins informativos e não constitui aconselhamento jurídico. Antes de assinar um CPCV, peça sempre a revisão de um advogado ou solicitador qualificado em Portugal.</em></p></section></article></section></main>
+<footer class="bg-cream-card border-t border-gold/15 py-12 mt-16">
+<div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="text-center md:text-left">
+<div class="font-serif text-lg font-semibold tracking-wider text-charcoal">IRINA ABASHEVA</div>
+<div class="text-xs text-charcoal-light font-light mt-1" data-i18n="footer_subtitle">Consultoria Imobiliária em Portugal</div>
+</div>
+<div class="flex space-x-6 text-sm text-charcoal">
+<a class="hover:text-gold transition-colors" data-i18n="nav_home" href="../../">Início</a>
+<a class="hover:text-gold transition-colors" data-i18n="nav_services" href="../../services/">Serviços</a>
+<a class="hover:text-gold transition-colors" data-i18n="nav_articles" href="../">Artigos</a>
+<a class="hover:text-gold transition-colors" data-i18n="nav_contact" href="../../contact/">Contactos</a>
+</div>
+<div class="text-xs text-charcoal-light font-light text-center md:text-right">
+                © <span id="year-span"></span> Irina Abasheva. <span data-i18n="footer_rights">Todos os direitos reservados.</span>
+</div>
+</div>
+</footer>
+<script defer="True" src="/js/main.js"></script>
+<script>
+(function(){
+ const slug='before-you-sign-cpcv';
+ const lang=document.documentElement.lang || 'pt';
+ const storageKey='abasheva-'+slug+'-'+lang;
+ const checks=[...document.querySelectorAll('.cpcv-item input[type="checkbox"]')];
+ const countEl=document.querySelector('[data-cpcv-count]');
+ const totalEl=document.querySelector('[data-cpcv-total]');
+ const fillEl=document.querySelector('[data-cpcv-fill]');
+ const resetBtn=document.querySelector('[data-cpcv-reset]');
+ const printBtn=document.querySelector('[data-cpcv-print]');
+ const total=checks.length;
+ if(totalEl) totalEl.textContent=total;
+ let saved={};
+ try{ saved=JSON.parse(localStorage.getItem(storageKey)||'{}') || {}; }catch(e){ saved={}; }
+ checks.forEach((cb, idx)=>{
+   const id=cb.getAttribute('data-id') || String(idx);
+   cb.checked=!!saved[id];
+   toggleDone(cb);
+   cb.addEventListener('change',()=>{
+      saved[id]=cb.checked;
+      localStorage.setItem(storageKey, JSON.stringify(saved));
+      toggleDone(cb);
+      update();
+   });
+ });
+ function toggleDone(cb){
+   const row=cb.closest('.cpcv-item');
+   if(!row) return;
+   row.classList.toggle('done', cb.checked);
+ }
+ function update(){
+   const done=checks.filter(c=>c.checked).length;
+   if(countEl) countEl.textContent=done;
+   if(fillEl) fillEl.style.width=((done/total)*100)+'%';
+ }
+ if(resetBtn){ resetBtn.addEventListener('click',()=>{
+   checks.forEach(cb=>{ cb.checked=false; toggleDone(cb); });
+   localStorage.removeItem(storageKey); saved={}; update();
+ }); }
+ if(printBtn){ printBtn.addEventListener('click',()=>window.print()); }
+ update();
+})();
+</script>
+</body>
+</html>
